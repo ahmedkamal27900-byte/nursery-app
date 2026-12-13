@@ -1,6 +1,6 @@
 // غيّر رقم النسخة عند كل تحديث للبرنامج عشان الموبايل ينزل الجديد
 const CACHE = 'nursery-v8';
-const ASSETS = ['./', './nursery_management_v8.html', './manifest.webmanifest', './logo.jpg'];
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './logo.jpg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
